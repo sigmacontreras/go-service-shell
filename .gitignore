@@ -1,0 +1,18 @@
+# binaries
+/bin/
+/server
+*.exe
+
+# local data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# env
+.env
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
